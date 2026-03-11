@@ -1,7 +1,7 @@
 package com.example.restservice.model;
 
 import java.util.Objects;
-
+//public  record Greeting(long id, String name,){}
 public class Greeting {
     private long id;
     private String content;
